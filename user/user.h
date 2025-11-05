@@ -26,6 +26,8 @@ int pause(int);
 int uptime(void);
 int getppid(void);
 int getancestor(int);
+int settickets(int);
+int getrunslices(void);
 
 // ulib.c
 int stat(const char*, struct stat*);
