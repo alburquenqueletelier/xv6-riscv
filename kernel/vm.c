@@ -534,7 +534,8 @@ sys_mrdprotect(void)
     pte_t *pte = walk(p->pagetable, va, 0);
     if (pte == 0 || (*pte & PTE_V) == 0)
       return -1;
-    *pte &= ~PTE_R; // Quitar permiso de lectura
+    *pte |= PTE_RDPROTECT;
+    *pte &= ~(PTE_R | PTE_W);
   }
 
   return 0;
@@ -556,7 +557,7 @@ sys_munrdprotect(void)
     return -1;
   if (addr % PGSIZE != 0)
     return -1;
-  //Verificar que la región esté dentro del espacio de usuario
+  // Verificar que la región esté dentro del espacio de usuario
   if (addr >= p->sz || addr + (uint64)len * PGSIZE > p->sz)
     return -1;
 
@@ -567,7 +568,8 @@ sys_munrdprotect(void)
     pte_t *pte = walk(p->pagetable, va, 0);
     if (pte == 0 || (*pte & PTE_V) == 0)
       return -1;
-    *pte |= PTE_R; // Restaurar permiso de lectura
+    *pte |= (PTE_R | PTE_W);  
+    *pte &= ~PTE_RDPROTECT;
   }
 
   return 0;

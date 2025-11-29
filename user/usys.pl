@@ -46,3 +46,5 @@ entry("getppid");
 entry("getancestor");
 entry("settickets");
 entry("getrunslices");
+entry("mrdprotect");
+entry("munrdprotect");
