@@ -1,4 +1,31 @@
-# Tarea 0 - Sistema Operativo
+# TIC312 - Sistema Operativo
+Este es un informe que aborda todas las tareas relacionadas a la asginatura Sistema Operativo de la UAI acorde a la planificación.
+
+# Alumnos
+- Bryan Alburquenque
+- Patricio Bonilla
+
+# Profesor
+- Cristian Fuentes
+
+# Index
+- [TIC312 - Sistema Operativo](#tic312---sistema-operativo)
+- [Alumnos](#alumnos)
+- [Profesor](#profesor)
+- [Index](#index)
+- [Tarea 0 - Instalación y ejecución de xv6](#tarea-0---instalación-y-ejecución-de-xv6)
+  - [Requerimientos](#requerimientos)
+  - [1. Instalar dependencias necesarias](#1-instalar-dependencias-necesarias)
+  - [2. Clonar los repositorios](#2-clonar-los-repositorios)
+  - [3. Instalar la toolchain RISC-V](#3-instalar-la-toolchain-risc-v)
+  - [4. Compilar xv6-riscv](#4-compilar-xv6-riscv)
+  - [5. Ejecutar xv6-riscv con QEMU](#5-ejecutar-xv6-riscv-con-qemu)
+- [Imágenes de ejecución](#imágenes-de-ejecución)
+  - [Init qemu](#init-qemu)
+  - [ls command](#ls-command)
+  - [echo and cat command](#echo-and-cat-command)
+
+# Tarea 0 - Instalación y ejecución de xv6
 Pasos para instalar y ejeutar xv6-riscv en Linux con Debian12
 
 ## Requerimientos
