@@ -24,3 +24,5 @@
 #define SYS_getancestor 23
 #define SYS_settickets 24
 #define SYS_getrunslices 25
+#define SYS_mrdprotect 26
+#define SYS_munrdprotect 27

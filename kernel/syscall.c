@@ -105,6 +105,8 @@ extern uint64 sys_getppid(void);
 extern uint64 sys_getancestor(void);
 extern uint64 sys_settickets(void);
 extern uint64 sys_getrunslices(void);
+extern uint64 sys_mrdprotect(void);
+extern uint64 sys_munrdprotect(void);
 
 // An array mapping syscall numbers from syscall.h
 // to the function that handles the system call.
@@ -134,6 +136,8 @@ static uint64 (*syscalls[])(void) = {
 [SYS_getancestor] sys_getancestor,
 [SYS_settickets] sys_settickets,
 [SYS_getrunslices] sys_getrunslices,
+[SYS_mrdprotect] sys_mrdprotect,
+[SYS_munrdprotect] sys_munrdprotect,
 };
 
 void

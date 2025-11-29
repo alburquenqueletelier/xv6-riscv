@@ -28,6 +28,9 @@ int getppid(void);
 int getancestor(int);
 int settickets(int);
 int getrunslices(void);
+int mrdprotect(void *addr, int len);
+int munrdprotect(void *addr, int len);
+
 
 // ulib.c
 int stat(const char*, struct stat*);
